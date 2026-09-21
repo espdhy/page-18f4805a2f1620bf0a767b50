@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://geruizhineng.cn/sitemap.xml

@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "5075018ebace2bc38e2bdf07",
+  "owner": "espdhy",
+  "repo": "page-18f4805a2f1620bf0a767b50",
+  "title": "小飞机",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "18f4805a2f1620bf0a767b50",
+      "a": "小飞机",
+      "b": "2027最新官网",
+      "entity": "小飞机",
+      "brand": "小飞机",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "7c6b67365254b5734b0af9b00cb0a81138af21fead0e566494f0c70dc817b92b",
+      "content": {
+        "primary_entity": "小飞机",
+        "keyword1": "小飞机",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择适配客户端，Windows、macOS、Android、iOS 与路由器均有对应方案，订阅链接通用导入。",
+          "AI_CLIENTS_TITLE": "设备与客户端选择",
+          "AI_CLOSING_TEXT": "按流量与设备数量对号入座，订阅上手顺滑。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺畅",
+          "AI_DESCRIPTION": "，小飞机提供基础版、旗舰版与团队版三档套餐，分别覆盖每月 100GB、300GB 与 1000GB 流量，以及 3 台、5 台与 20 台设备同时在线。旗舰版带 IPLC 专线游戏加速与全节点流媒体解锁，团队版加入 VIP 高带宽节点与企业定制路由。客户端覆盖主流桌面与移动系统，订阅配置简单，按年付可省约两个月费用。",
+          "AI_FEATURES_INTRO": "从套餐配置、设备数量到订阅周期，三点帮你快速对齐需求。",
+          "AI_FEATURES_TITLE": "核心特点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、3 台设备，适合轻度浏览与单人多设备切换。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB、5 台设备，含 IPLC 专线游戏加速与全节点流媒体解锁。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB、20 台设备，支持企业定制路由与专属客户经理服务。",
+          "AI_FEATURE_TITLE_1": "按量选套餐",
+          "AI_FEATURE_TITLE_2": "按场景选配置",
+          "AI_FEATURE_TITLE_3": "按规模选服务",
+          "AI_GUIDE_INTRO": "三步完成从选服务到订阅导入的准备流程。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "小飞机面向需要稳定连接的用户，提供基础版、旗舰版与团队版三档套餐，覆盖 100GB 至 1000GB 月流量与 3 至 20 台设备在线需求。旗舰版引入 IPLC 专线优化游戏加速，团队版支持企业定制路由。选择合适套餐后，按设备系统安装客户端并导入订阅即可开始使用。",
+          "AI_HERO_SUBTITLE": "三档套餐，多设备订阅",
+          "AI_HIGHLIGHT_1": "100GB 至 1000GB 月流量可选",
+          "AI_HIGHLIGHT_2": "3 台至 20 台设备同时在线",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 专线加速",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年。按设备数量与月流量对比，旗舰版适合多设备与游戏场景，团队版面向高流量与多人协作。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据月流量、在线设备数量和预算，在基础版、旗舰版与团队版中确定套餐。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认设备系统与客户端版本满足条件。",
+          "AI_STEP_TEXT_3": "按客户端文档导入订阅链接，完成配置后即可在对应设备上使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "小飞机多设备订阅",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备；团队版每月 1000GB、支持 20 台设备。可根据日常流量与同时在线设备数量选择。",
+          "AI_FAQ_ANSWER_2": "小飞机节点覆盖常见地区，旗舰版提供 IPLC 专线节点用于游戏加速，团队版配备 VIP 高带宽节点。实际速度受本地网络与线路负载影响。",
+          "AI_FAQ_ANSWER_3": "三档套餐均支持年付，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。年付相比月付更划算，适合长期使用的用户。",
+          "AI_FAQ_ANSWER_4": "先确认设备数量与每月流量需求，再看是否需要 IPLC 专线或多人协作功能。设备多、流量大可选团队版，单人或小家庭可选基础版或旗舰版。",
+          "AI_FAQ_ANSWER_5": "在客户端中导入订阅链接即可使用，具体导入方式可参照对应客户端的说明文档。建议先在小飞机账号中确认订阅信息，再完成客户端配置。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "小飞机三档套餐分别适合什么情况？",
+          "AI_FAQ_QUESTION_2": "小飞机的线路速度表现如何？",
+          "AI_FAQ_QUESTION_3": "小飞机支持年付吗？",
+          "AI_FAQ_QUESTION_4": "如何选择适合自己的套餐？",
+          "AI_FAQ_QUESTION_5": "订阅后如何在客户端使用？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "geruizhineng.cn",
+    "host": "geruizhineng.cn"
+  },
+  "file_hashes": {
+    "index.html": "5d67da7aa5406f23470868a8a7927c68139d7e1309e6c1fef1fe87ce89e06927",
+    "sitemap.xml": "3a3bc014df692e17e7f87b1e4d3a6ed007c29083c6e562c4f34c989f0d1cba7f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "4f86da9395ea5ea527352c4072d64a74989baa20640b745154f10e4d02411347",
+    "robots.txt": "3154acabf5c48a9face21235ef9b7900c36ce490d37bb4dac83f3131b5398c8a",
+    "e7726df7856744eb6c2343e0836d5e3b.txt": "ac9d62d9ebbde2f7cd8d898565c90aeeecdc05d7714b243579321affcd5ece15"
+  },
+  "revision": "af4d2f35892063f3d78934fba4656213d4194b8f4086cfb42f663fbd9b2e845d"
+}
